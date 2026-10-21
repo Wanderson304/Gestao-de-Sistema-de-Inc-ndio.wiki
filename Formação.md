@@ -1,5 +1,7 @@
 **Formação**
 
+Associado a [Alarmes e sensores](https://github.com/Wanderson304/SGI-CFTV/wiki/6.0-%E2%80%90-Alarmes-e-sensores) <br>
+
 [ENTENDA COMO FUNCIONA UMA CENTRAL DE SDAI - Sistema de Detecção e Alarme de Incêndio](https://www.youtube.com/watch?v=dO412zAxsVw) <br>
 [Serie Desvendando o SDAI](https://www.youtube.com/playlist?list=PL77Fq5guzoNnHv4AE8BWGLNymyeMFxMVp) <br>
 [Aulão Projeto Executivo de Alarme de Incêndio (SDAI)](https://www.youtube.com/watch?v=ESEGRWPnUsM) <br>
