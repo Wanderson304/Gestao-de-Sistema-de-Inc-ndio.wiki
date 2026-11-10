@@ -11,6 +11,7 @@
 
 **Hidrantes**
 
+[Hidrantes | Componentes do Sistema](https://www.youtube.com/watch?v=Y2ReiwxpTIc) <br>
 [HIDRANTES: Inspeção e Vistoria dos Sistemas](https://www.youtube.com/watch?v=gGpG-h4jjHU) <br>
 [Funcionamento do sistema de hidrante, com reservatório ELEVADO](https://www.youtube.com/watch?v=_O0bS9Sk2Gw) <br>
 [CHECKLIST DO SISTEMA DE HIDRANTES E MANGOTINHOS –
