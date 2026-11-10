@@ -8,6 +8,7 @@
 [INSPEÇÃO DE EXTINTORES NIVEL 1](https://www.youtube.com/watch?v=kNRBCKVJ6Nw) <br>
 [INSPEÇÃO DE EXTINTOR NA PRÁTICA PARTE - 1](https://www.youtube.com/watch?v=IcKYUhMcU2Y) <br>
 [INSPEÇÃO DE EXTINTOR NA PRÁTICA PARTE - 2](https://www.youtube.com/watch?v=YenOtt-srGA) <br>
+[HIDRANTES. Descubra como fazer uma inspeção e vistoria de HIDRANTES](https://www.youtube.com/watch?v=JnPjCX58rDY) <br>
 
 **Hidrantes**
 
