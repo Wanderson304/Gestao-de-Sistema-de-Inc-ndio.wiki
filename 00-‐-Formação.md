@@ -10,6 +10,7 @@ Associado a [segurança Privada](https://github.com/Wanderson304/Gestao-de-Segur
 [Instalação de Central de Alarme de Incêndio Convencional – Veja o Passo a Passo! ILUMAC](https://www.youtube.com/watch?v=DYsNOtlFjFQ) <br>
 [Curso Detecção e alarme de Incêndio](https://www.youtube.com/watch?v=0R0U8UEYh0A&list=PLZwbG9TQxNZYF4soaKvKjFpKaSNKkwdFk) <br>
 [Formação profissional para instaladores em Sistemas de Alarme e Detecção de incêndio](https://hotmart.com/pt-br/marketplace/produtos/tecnicas-em-sistemas-de-alarme-e-deteccao-de-incendio-curso-instalador/X77434156X) <br>
+[Formação Especialista em Alarmes de Incêndio](https://engenhariaincendio.com.br/instalador-de-elite/) - [[BASE]] <br>
 
 [Tutoriais - Centrais de incêndio](https://www.youtube.com/playlist?list=PLds5na9TX3-Lp7eKAJqQV3gCdr6S3FCWp) <br>
 [Sistemas de Detecção e Alarme de Incêndio - Intelbras](https://cursos.intelbras.com.br/portal/layout/927/intelbras/pg_interna_sistema.asp?aW5jbHVkZT1jYXRhbG9nby90cmlsaGFzX3ZpZXcuYXNwJlRyaWxoYUlEPTEyMDcma3RfZGlkYXhpcz10b3A=) <br>
