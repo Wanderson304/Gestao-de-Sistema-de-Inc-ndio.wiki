@@ -1,6 +1,7 @@
 **Formação**
 
 Associado a [Alarmes e sensores](https://github.com/Wanderson304/SGI-CFTV/wiki/6.0-%E2%80%90-Alarmes-e-sensores) <br>
+Associado a [segurança Privada](https://github.com/Wanderson304/Gestao-de-Seguranca-Privada/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o-Operacional) <br>
 
 [ENTENDA COMO FUNCIONA UMA CENTRAL DE SDAI - Sistema de Detecção e Alarme de Incêndio](https://www.youtube.com/watch?v=dO412zAxsVw) <br>
 [Serie Desvendando o SDAI](https://www.youtube.com/playlist?list=PL77Fq5guzoNnHv4AE8BWGLNymyeMFxMVp) <br>
