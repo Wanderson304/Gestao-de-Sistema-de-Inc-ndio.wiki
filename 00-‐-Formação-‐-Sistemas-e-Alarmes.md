@@ -21,14 +21,3 @@ Associado a [segurança Privada](https://github.com/Wanderson304/Gestao-de-Segur
 
 ======================================================================== <br>
 
-**Intelbras**
-
-????
-
-**Segurimax**
-
-????
-
-**Bosh**
-
-????
