@@ -1,7 +1,8 @@
 **Formação Avançada**
 
 Associado a [Alarmes e sensores](https://github.com/Wanderson304/SGI-CFTV/wiki/6.0-%E2%80%90-Alarmes-e-sensores) <br>
-Associado a [segurança Privada](https://github.com/Wanderson304/Gestao-de-Seguranca-Privada/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o-Operacional) <br>
+Associado a [Segurança Privada](https://github.com/Wanderson304/Gestao-de-Seguranca-Privada/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o-Operacional) <br>
+Associado a [Kit de Segurança](https://github.com/Wanderson304/SGI-CFTV/wiki/9.7-%E2%80%90-KIT-de-Seguran%C3%A7a) <br>
 
 [Mapa Visual de PPCI](https://guiappci.com/?utm_source=FB&utm_campaign=CP5%20-%2015%2F10%20-%20ATLAS%20PPCI%20-%20ABO%20BID%7C120251113774430517&utm_medium=AD54%7C120251113994790517&utm_content=AD54%7C120251113994760517&utm_term=Instagram_Reels&fbclid=PAb21jcAVggqdleHRuA2FlbQEwAHBkb2YCYWRpZAGrN8BMONDVc3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGngpIVYmiszSraaVAgCDoyUCZCGLceDeGX7pnVmf-PK4-f1ac3FVMD5tJ-bxo_aem_3TR62dHJ61ht2YcfWID3pQ&utm_id=120251113774430517) - [[BASE]] <br>
 
