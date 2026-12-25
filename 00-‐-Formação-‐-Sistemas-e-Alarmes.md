@@ -22,7 +22,6 @@ Associado a [Kit de Segurança](https://github.com/Wanderson304/SGI-CFTV/wiki/9.
 [Formação profissional para instaladores em Sistemas de Alarme e Detecção de incêndio](https://hotmart.com/pt-br/marketplace/produtos/tecnicas-em-sistemas-de-alarme-e-deteccao-de-incendio-curso-instalador/X77434156X) <br>
 [Formação Especialista em Alarmes de Incêndio](https://engenhariaincendio.com.br/instalador-de-elite/) - [[BASE]] <br>
 [Formação Sistema de Detecção e Alarme de Incêndio](https://asci.eadplataforma.app/curso/diplomado-em-sistema-de-deteccao-e-alarme-de-incendio-64f8e3373e490?srsltid=AU7gw4UE6PE1nW3zmO8ubkOtpqmHROpmrkGXUa_HreFyBuV9ejTOSFiL) - [[BASE]] <br>
-[FORMAÇÃO DE PROJETISTAS DE SISTEMAS](https://sygma-sms.coursify.me/courses/curso-formacao-de-projetistas-de-sistemas-de-deteccao-e-alarme-de-incendio-sdai) <br>
 
 ======================================================================== <br>
 
